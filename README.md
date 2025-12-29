@@ -1,0 +1,2 @@
+# DjangoAsyncViews
+Exercicio async view 
